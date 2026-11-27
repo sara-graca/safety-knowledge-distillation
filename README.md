@@ -63,7 +63,6 @@ Differences were tested with McNemar tests and a Bonferroni correction. The full
 
 - Runs on a **free Colab T4 GPU**. The student and guard are in fp32, the teacher in fp16.
 - Results (guard verdicts, generated answers, LoRA adapters, logs) are saved to Google Drive (`OUT_DIR`). Each step **skips what is already saved**, so the notebook can be rerun after a disconnection without redoing finished work.
-- The data is downloaded by the notebook from the course server.
 
 ## Data and models
 
